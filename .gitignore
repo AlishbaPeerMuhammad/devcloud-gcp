@@ -1,0 +1,23 @@
+﻿# Terraform local cache & provider binaries
+.terraform/
+.terraform.lock.hcl
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Real secrets/account values
+terraform.tfvars
+*.tfvars.json
+
+# SSH keys / service account keys
+*.pem
+*.key
+id_rsa*
+*-sa-key.json
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
