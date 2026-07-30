@@ -1,0 +1,26 @@
+# Terraform local cache & provider binaries
+.terraform/
+.terraform.lock.hcl
+
+# This bootstrap's own state - it stays local (chicken-and-egg: this config
+# creates the bucket that the MAIN project's state will live in, but this
+# config's own state has nowhere else to go)
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Saved plan files
+tfplan
+*.tfplan
+
+# Real secrets/account values
+terraform.tfvars
+*.tfvars.json
+*.json
+!package.json
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
