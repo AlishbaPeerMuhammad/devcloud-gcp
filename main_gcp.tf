@@ -1,5 +1,10 @@
 
 terraform {
+  backend "gcs" {
+    bucket = "REPLACE-WITH-YOUR-UNIQUE-GCS-BUCKET-NAME"
+    prefix = "devcloud/gcp/state"
+  }
+
   required_providers {
     google = {
       source  = "hashicorp/google"
